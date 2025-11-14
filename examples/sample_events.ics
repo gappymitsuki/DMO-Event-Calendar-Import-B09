@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gappy DMO Event Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Osaka Tourism Events
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:osaka-summer-festival-2025@example.com
+DTSTART:20250720T100000Z
+DTEND:20250720T210000Z
+DTSTAMP:20250101T000000Z
+SUMMARY:Osaka Summer Festival 2025
+DESCRIPTION:Annual summer festival featuring traditional performances, food stalls, and fireworks. 大阪の夏祭り：伝統芸能、屋台、花火。
+LOCATION:Osaka Castle Park, 1-1 Osakajo, Chuo-ku, Osaka
+CATEGORIES:Festival,Summer,Traditional
+URL:https://example.com/osaka-summer-fest
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tech-expo-osaka-2025@example.com
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250513
+DTSTAMP:20250101T000000Z
+SUMMARY:Tech Expo Osaka 2025
+DESCRIPTION:International technology exhibition showcasing the latest innovations in AI, robotics, and sustainable tech.
+LOCATION:Intex Osaka, 1-5-102 Nanko-Kita, Suminoe-ku, Osaka
+CATEGORIES:Exhibition,Technology,Business
+URL:https://example.com/tech-expo-osaka
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:weekly-farmers-market@example.com
+DTSTART:20250406T080000
+DTEND:20250406T130000
+DTSTAMP:20250101T000000Z
+SUMMARY:Sunday Farmers Market
+DESCRIPTION:Fresh local produce, handmade crafts, and street food every Sunday morning.
+LOCATION:Tennoji Park, 1-108 Chausuyamacho, Tennoji-ku, Osaka
+CATEGORIES:Market,Food,Local
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20251231
+URL:https://example.com/farmers-market
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

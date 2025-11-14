@@ -1,0 +1,64 @@
+# CSV Column Mapping Configuration for Gappy DMO Event Importer
+# CSVカラムマッピング設定
+
+# Map Gappy field names to CSV column names
+# Gappyフィールド名とCSV列名のマッピング
+column_mapping:
+  id: "Event ID"
+  title: "Title"
+  description: "Description"
+  category: "Category"
+  tags: "Tags"                    # comma-separated tags in CSV / CSVではカンマ区切りのタグ
+  location_name: "Venue"
+  address: "Address"
+  city: "City"
+  prefecture: "Prefecture"
+  country: "Country"
+  lat: "Latitude"
+  lng: "Longitude"
+  start_time: "Start DateTime"
+  end_time: "End DateTime"
+  allday: "All Day"
+  timezone: "Timezone"
+  language: "Language"
+  price_from: "Price From"
+  price_to: "Price To"
+  currency: "Currency"
+  booking_required: "Booking Required"
+  booking_url: "Booking URL"
+  url: "Event URL"
+  image_url: "Image URL"
+  is_active: "Is Active"
+
+# Default values for fields if not present in CSV
+# CSVにない場合のデフォルト値
+defaults:
+  country: "Japan"
+  currency: "JPY"
+  language: "en"
+  is_active: true
+  allday: false
+
+# Field transformations
+# フィールド変換ルール
+transforms:
+  tags:
+    type: "split_comma"           # Split comma-separated string into list / カンマ区切り文字列をリストに分割
+  allday:
+    type: "bool_from_str"         # Convert string to boolean / 文字列をブール値に変換
+  booking_required:
+    type: "bool_from_str"
+  is_active:
+    type: "bool_from_str"
+  start_time:
+    type: "datetime_parse"        # Parse datetime to ISO 8601 / datetimeをISO 8601に解析
+  end_time:
+    type: "datetime_parse"
+  lat:
+    type: "float"                 # Convert to float / floatに変換
+  lng:
+    type: "float"
+  price_from:
+    type: "float"
+  price_to:
+    type: "float"
